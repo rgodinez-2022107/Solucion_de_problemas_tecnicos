@@ -1,1 +1,0 @@
-# Solucion_de_problemas_tecnicos
